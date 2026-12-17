@@ -2,4 +2,8 @@ module
 
 public import LargeDeviations.GradientBarrier
 public import LargeDeviations.GradientBarrierMulti
+public import LargeDeviations.DomainExit
+public import LargeDeviations.LowestBarrier
 public import LargeDeviations.PlanarEquilibria
+public import LargeDeviations.Leapfrog
+public import LargeDeviations.RingOfMinima
