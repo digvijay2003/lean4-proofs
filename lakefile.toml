@@ -1,5 +1,5 @@
 name = "practice"
-defaultTargets = ["Practice"]
+defaultTargets = ["Practice", "LargeDeviations"]
 
 [[require]]
 name = "mathlib"
@@ -8,3 +8,6 @@ rev = "871701f332a5026610d2548b3c615e97cc427c7e"
 
 [[lean_lib]]
 name = "Practice"
+
+[[lean_lib]]
+name = "LargeDeviations"
