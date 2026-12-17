@@ -1,3 +1,5 @@
 module
 
 public import LargeDeviations.GradientBarrier
+public import LargeDeviations.GradientBarrierMulti
+public import LargeDeviations.PlanarEquilibria
